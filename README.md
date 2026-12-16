@@ -24,7 +24,7 @@ Je conçois des applications web et mobiles ainsi que des API REST, avec une att
 **[EasyImmo](https://github.com/Nafissatou25/easyimmo)** : site web pour une agence immobilière, avec un formulaire de contact.
 *Symfony, PHP, MySQL*
 
-La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise). Je peux présenter le code en entretien.
+La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise).
 
 ### Technologies
 
@@ -41,3 +41,4 @@ La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise). Je 
 ### En ce moment
 
 Je renforce mes compétences en React, Node.js et TypeScript.
+Je renforce mes compétences en Next.js.

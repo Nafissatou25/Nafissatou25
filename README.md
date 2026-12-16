@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I'm Nafissatou NANA
 
-<!--
-**Nafissatou25/Nafissatou25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior full stack developer (web & mobile) based in Maroua, Cameroon, open to remote opportunities.
 
-Here are some ideas to get you started:
+I build web and mobile applications and REST APIs, with a focus on clean code and a good user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+
+**Front-end:** HTML, CSS, JavaScript, TypeScript, React, Next.js
+
+**Back-end:** Node.js, Laravel, Symfony, Spring Boot
+
+**Mobile:** Flutter, React Native
+
+**Databases:** MySQL, PostgreSQL
+
+**Tools:** Git, GitHub, GitLab, Postman, Figma, VS Code
+
+### Experience
+
+Internships at SOCADEL, SYGALIN and GDT: a customer complaint ticketing system (Laravel, Flutter), a staff attendance web app (Next.js, Node.js), a budget management API (Spring Boot) and a family social network app (Flutter).
+
+### Currently
+
+Strengthening my skills in React, Node.js and TypeScript.

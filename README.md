@@ -1,43 +1,43 @@
-## Hi, I'm Nafissatou NANA
+## Bonjour, je suis Nafissatou NANA
 
-Junior full stack developer (web & mobile) based in Maroua, Cameroon, open to remote opportunities.
+Développeuse full stack junior (web & mobile) basée à Maroua, au Cameroun, ouverte au télétravail.
 
-I build web and mobile applications and REST APIs, with a focus on clean code and a good user experience.
+Je conçois des applications web et mobiles ainsi que des API REST, avec une attention particulière à la qualité du code et à l'expérience utilisateur.
 
-### Featured projects
+### Projets phares
 
-**DevBridge Africa** (CADEV 2026, team of 3): a community platform for African developers, with tech events, verified answers by country and a reputation system. I built the events module, reactions and comments, country verification and the reputation engine.
+**DevBridge Africa** (CADEV 2026, équipe de 3) : plateforme communautaire pour développeurs africains, avec des événements tech, des réponses vérifiées par pays et un système de réputation. J'ai développé le module d'événements, les réactions et commentaires, la vérification par pays et le moteur de réputation.
 *Next.js, TypeScript, Prisma, PostgreSQL*
 
-**Customer complaint management** (SOCADEL internship): a ticketing system for customer complaints, with a mobile app that works offline and sends notifications.
+**Gestion des réclamations clients** (stage SOCADEL) : système de ticketing pour les réclamations clients, avec une application mobile qui fonctionne hors ligne et envoie des notifications.
 *Laravel, Flutter, MySQL, Postman*
 
-**Staff attendance app** (SOCADEL): a web app to track staff attendance.
+**Application de pointage du personnel** (SOCADEL) : application web de suivi des présences du personnel.
 *Next.js, Node.js*
 
-**Budget management system** (GDT internship): a budget management API with a notification service, and its mobile app.
+**Système de gestion budgétaire** (stage GDT) : API de gestion budgétaire avec un service de notifications, et son application mobile.
 *Spring Boot, Flutter, MySQL, Postman*
 
-**Object Finder** (GDT internship): a mobile app to report and find lost objects.
+**Object Finder** (stage GDT) : application mobile pour signaler et retrouver des objets perdus.
 *React Native, MySQL, Postman*
 
-**[EasyImmo](https://github.com/Nafissatou25/easyimmo)**: a website for a real estate agency, with a contact form.
+**[EasyImmo](https://github.com/Nafissatou25/easyimmo)** : site web pour une agence immobilière, avec un formulaire de contact.
 *Symfony, PHP, MySQL*
 
-Most of these repositories are private (team or company projects). I am happy to walk through the code in an interview.
+La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise). Je peux présenter le code en entretien.
 
-### Tech stack
+### Technologies
 
-**Front-end:** HTML, CSS, JavaScript, TypeScript, React, Next.js
+**Front-end :** HTML, CSS, JavaScript, TypeScript, React, Next.js
 
-**Back-end:** Node.js, Laravel, Symfony, Spring Boot
+**Back-end :** Node.js, Laravel, Symfony, Spring Boot
 
-**Mobile:** Flutter, React Native
+**Mobile :** Flutter, React Native
 
-**Databases:** MySQL, PostgreSQL
+**Bases de données :** MySQL, PostgreSQL
 
-**Tools:** Git, GitHub, GitLab, Postman, Figma, VS Code, Cursor, Claude Code
+**Outils :** Git, GitHub, GitLab, Postman, Figma, VS Code, Cursor, Claude Code
 
-### Currently
+### En ce moment
 
-Strengthening my skills in React, Node.js and TypeScript.
+Je renforce mes compétences en React, Node.js et TypeScript.

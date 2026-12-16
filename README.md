@@ -40,5 +40,4 @@ La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise).
 
 ### En ce moment
 
-Je renforce mes compétences en React, Node.js et TypeScript.
 Je renforce mes compétences en Next.js.

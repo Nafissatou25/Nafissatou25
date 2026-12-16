@@ -28,7 +28,9 @@ La plupart de ces dépôts sont privés (projets d'équipe ou d'entreprise).
 
 ### Technologies
 
-**Front-end :** HTML, CSS, JavaScript, TypeScript, React, Next.js
+**Langages :** HTML, CSS, JavaScript, TypeScript, PHP, Java, Dart, SQL
+
+**Front-end :** React, Next.js
 
 **Back-end :** Node.js, Laravel, Symfony, Spring Boot
 
